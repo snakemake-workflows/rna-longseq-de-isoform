@@ -40,7 +40,7 @@ Long-read RNA sequencing technologies enable the characterization of full-length
 We present a modular, reproducible workflow tailored for differential expression and alternative splicing analysis from long-read RNA sequencing data.
 The workflow is designed for use on high-performance compute (HPC) clusters or cloud systems, enabling efficient parallel execution of computationally intensive steps such as read alignment, quantification, and isoform detection.
 
-It supports quality filtering, statistical analysis of gene expression across conditions, and isoform-level splicing analysis. For ill-annotated or novel genomes, it includes an optional annotation step based on local similarity searches to assign putative gene functions.
+It supports quality filtering, statistical analysis of gene expression across conditions, and isoform-level splicing analysis. For ill-annotated or novel transcriptomes, it includes an optional annotation step based on local similarity searches to assign putative gene functions.
 Reference data can be supplied via local files or retrieved automatically using NCBI accession numbers.
 
 The workflow is well-suited for researchers working with large datasets and complex experimental designs who require reproducible, scalable, and HPC-compatible analysis workflows.
@@ -56,19 +56,9 @@ To support these cases, the workflow includes optional local alignments using to
 Several tools exist for alternative splicing analysis as stand-alone tools for isoform-level analysis, such as FLAIR [@tang_full-length_2020], ESPRESSO [@gao_espresso_2023], Bambu [@chen_context-aware_2023], or IsoQuant [@prjibelski_accurate_2023]. However, they often do not store parameterization, offer HPC compatibility, or automated end-to-end pipelines. Many require manual intervention (particularly for pre- and post-processing) or are not designed for scalable execution across multiple samples and conditions.
 The present workflow distinguishes itself by integrating differential expression analysis (via DESeq2 [@zhu_heavy-tailed_2019]) and alternative splicing detection (using FLAIR) into a modular Snakemake workflow. It supports automatic reference data retrieval, optional functional annotation for non-model organisms, and is designed for execution on HPC clusters or cloud environments — features rarely combined in individual tools.
 
-Several existing tools, such as FLAIR [@tang_full-length_2020], provide frameworks for isoform-level analysis of long-read transcriptomic data.
-While these tools offer powerful features, they often rely on manual configuration, may not fully support reproducible execution across computing environments, and frequently lack integration with high-performance computing (HPC) infrastructure.
+A distinctive feature of the presented workflow is its capability to operate on ill-annotated or completely unannotated transcriptomes. To support these cases, the workflow includes optional local alignments using tools such as BLAST [@altschul_basic_1990;@camacho_blast_2009] or lambda [@hauswedell_lambda3_2024], combined with databases like UniProt [(https://doi.org/10.1093/nar/gkae1010)] enabling the functional annotation of transcripts by identifying putative gene functions. This enhances interpretability in non-model organisms and supports analyses in less-characterized transcriptomes.
 
-To address these gaps, we present a Snakemake-based workflow that automates the analysis of Nanopore long-read sequencing data with a focus on differential gene expression and alternative splicing detection.
-While other workflows exist that support either differential expression analysis or isoform-level analysis, our workflow integrates both in a modular and reproducible workflow designed for scalability across local machines, HPC clusters, and cloud environments.
-
-A distinctive feature of our workflow is its capability to operate on ill-annotated or completely unannotated genomes.
-To support these cases, the workflow includes optional local alignments using tools such as BLAST [@altschul_basic_1990;@camacho_blast_2009] or lambda [@hauswedell_lambda3_2024], enabling the functional annotation of transcripts by identifying putative gene functions.
-This enhances interpretability in non-model organisms and supports exploratory analyses in less-characterized transcriptomes.
-
-By leveraging Snakemake’s robust workflow management capabilities [@molder_sustainable_2025], our workflow offers transparent provenance tracking, efficient resource handling, and reproducible execution.
-It provides a flexible foundation for advanced long-read transcriptomic analyses and fills a critical gap in the ecosystem of accessible, reproducible, and extensible workflows for Nanopore RNA sequencing data.
-
+By leveraging Snakemake’s robust workflow management capabilities [@molder_sustainable_2025], our workflow offers reproducible execution and analysis, efficient resource handling, and automated report generation. It provides a flexible foundation for advanced transcriptomic analyses and fills a critical gap in the ecosystem of accessible, reproducible, and extensible workflows for long-read sequencing data.
 
 # Software design
 
