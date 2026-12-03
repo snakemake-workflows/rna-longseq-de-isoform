@@ -35,7 +35,7 @@ bibliography: paper.bib
 
 # Summary
 
-Long-read RNA sequencing technologies enable the characterization of full-length transcripts and complex splicing patterns. While offering new opportunities for transcriptomic analysis, these data come with substantial computational demands, especially when scaling to multiple samples, replicates, and experimental conditions.
+Long-read RNA sequencing technologies enable the characterization of full-length transcript isoform identification and complex splicing patterns. While offering new opportunities for transcriptomic analysis, these data come with substantial computational demands, especially when scaling to multiple samples, replicates, and experimental conditions.
 
 We present a modular, reproducible workflow tailored for differential expression and alternative splicing analysis from long-read RNA sequencing data.
 The workflow is designed for use on high-performance compute (HPC) clusters or cloud systems, enabling efficient parallel execution of computationally intensive steps such as read alignment, quantification, and isoform detection.
@@ -43,7 +43,7 @@ The workflow is designed for use on high-performance compute (HPC) clusters or c
 It supports quality filtering, statistical analysis of gene expression across conditions, and isoform-level splicing analysis. For ill-annotated or novel genomes, it includes an optional annotation step based on local similarity searches to assign putative gene functions.
 Reference data can be supplied via local files or retrieved automatically using NCBI accession numbers.
 
-It is well-suited for researchers working with large datasets and complex experimental designs who require transparent, reproducible, and HPC-compatible analysis workflows.
+The workflow is well-suited for researchers working with large datasets and complex experimental designs who require reproducible, scalable, and HPC-compatible analysis workflows.
 
 # Statement of Need
 
