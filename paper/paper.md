@@ -13,18 +13,20 @@ authors:
   - name: Sören Lukas Hellmann
     orcid: 0000-0003-4958-1419
     affiliation: 1
-  - name: Christiane Krämer
+  - name: Christiane Kraemer
     orcid: 0009-0000-6220-076X
     affiliation: 1
   - name: Christian Meesters
     corresponding: true
     orcid: 0000-0003-2408-7588
-    affiliation: 2
+    affiliation: 3
 affiliations:
-  - name: Nucleic Acids Core Facility, Johannes Gutenberg-University Mainz, Germany
+  - name: Nucleic Acids Core Facility, Johannes Gutenberg-University, Mainz, Germany
     index: 1
-  - name: NHR-SouthWest / High Performance Computing Group, Johannes Gutenberg-University   Mainz, Germany
+  - name: NHR-SouthWest / Center for Scientific Computing, Johann Wolfgang Goethe University, Frankfurt, Germany
     index: 2
+  - name: NHR-SouthWest / HPC Performance Computing Group, Johannes Gutenenberg-University, Mainz, Germany
+    index: 3
    
 date: 04 April 2025 <- update
 bibliography: paper.bib
