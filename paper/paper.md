@@ -53,17 +53,8 @@ To support these cases, the workflow includes optional local alignments using to
 
 # State of the Field
 
-While several tools exist for alternative splicing analysis — such as FLAIR [@tang_full-length_2020], ESPRESSO [gao_espresso_2023], Bambu [chen_context-aware_2023] or IsoQuant [prjibelski_accurate_2023]  as a stand-alone tool for isoform-level analysis — they often lack full reproducibility, HPC support, or automated end-to-end pipelines. Many require manual intervention (particularly for pre- and post-processing), lack transparent provenance, or are not designed for scalable execution across multiple samples and conditions.
-Our workflow distinguishes itself by integrating differential expression analysis (via DESeq2 [@zhu_heavy-tailed_2019]) and alternative splicing detection (using FLAIR) into a modular Snakemake workflow. It supports automatic reference data retrieval, optional functional annotation for non-model organisms, and is designed for execution on HPC clusters or cloud environments — features rarely combined in existing tools.
-We chose to build rather than contribute to existing frameworks because no current tool provides the combination of reproducibility, scalability, modularity, and annotation flexibility required for large-scale, complex experimental designs using long-read data. Our workflow fills this gap by offering a solution that is both user-friendly and robust.
-
-
-
-
-
-Long-read sequencing technologies, such as Oxford Nanopore Technologies (ONT), have revolutionized transcriptomic studies by enabling direct detection of full-length RNA molecules [@delahaye_sequencing_2021].
-This advancement facilitates more accurate analyses of differential gene expression [@dong_long_2021] and alternative splicing events, both of which are essential for understanding transcriptomic complexity and functional genomics.
-However, analysing long-read transcriptomic data remains technically challenging due to the intricacies of read preprocessing, isoform-level quantification, and the need for reproducible and scalable computational workflows.
+Several tools exist for alternative splicing analysis as stand-alone tools for isoform-level analysis, such as FLAIR [@tang_full-length_2020], ESPRESSO [@gao_espresso_2023], Bambu [@chen_context-aware_2023], or IsoQuant [@prjibelski_accurate_2023]. However, they often do not store parameterization, offer HPC compatibility, or automated end-to-end pipelines. Many require manual intervention (particularly for pre- and post-processing) or are not designed for scalable execution across multiple samples and conditions.
+The present workflow distinguishes itself by integrating differential expression analysis (via DESeq2 [@zhu_heavy-tailed_2019]) and alternative splicing detection (using FLAIR) into a modular Snakemake workflow. It supports automatic reference data retrieval, optional functional annotation for non-model organisms, and is designed for execution on HPC clusters or cloud environments — features rarely combined in individual tools.
 
 Several existing tools, such as FLAIR [@tang_full-length_2020], provide frameworks for isoform-level analysis of long-read transcriptomic data.
 While these tools offer powerful features, they often rely on manual configuration, may not fully support reproducible execution across computing environments, and frequently lack integration with high-performance computing (HPC) infrastructure.
